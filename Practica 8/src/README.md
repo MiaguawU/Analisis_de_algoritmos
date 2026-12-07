@@ -1,1 +1,1 @@
-# Practica 6. Multiplicacion de matrices. METODOS Strassen, Strassen Winograd y tradicional
+# Practica 8. Código de Huffman
